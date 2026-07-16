@@ -95,4 +95,4 @@ npm run start
 This project was architected and developed by **Braintisa**, focusing on modern web standards, premium user experience, and localized digital solutions.
 
 ---
-*Created with ❤️ in Sri Lanka.*
+*Created with Braintisa in Sri Lanka.*
