@@ -34,9 +34,9 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 border-b border-white/10">
           {/* Column 1: Brand details (4 cols) */}
           <div className="lg:col-span-4 flex flex-col">
-            <div className="relative w-20 h-20 bg-white rounded-full p-1 shadow-md mb-2">
+            <div className="relative w-20 h-20">
               <Image
-                src="/logo.png"
+                src="/images/logo/Setharana%20Travels%20logo.png"
                 alt="සේතරණ ට්‍රැවල්ස් Logo"
                 fill
                 className="object-contain p-1"

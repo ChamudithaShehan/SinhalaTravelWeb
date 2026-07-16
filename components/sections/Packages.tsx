@@ -148,8 +148,7 @@ export const Packages: React.FC = () => {
 
                     <Button
                       onClick={() => handleSelectPackage(pkg.title)}
-                      variant={pkg.isPopular ? "primary" : "outline"}
-                      className="w-full font-bold flex items-center justify-center gap-2"
+                      className="w-full font-bold flex items-center justify-center gap-2 border-2 border-[#0e4a39] text-[#0e4a39] bg-transparent hover:bg-[#0e4a39] hover:text-white transition-colors"
                     >
                       <span>විස්තර බලන්න</span>
                       <ArrowRight className="w-4 h-4" />

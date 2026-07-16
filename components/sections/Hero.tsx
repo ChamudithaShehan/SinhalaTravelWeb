@@ -41,7 +41,7 @@ const StatCounter: React.FC<StatCounterProps> = ({ end, label, suffix = "" }) =>
 
   return (
     <motion.div
-      onViewportEnter={() => setStartCount(true)}
+      onViewportEnter={() => setTimeout(() => setStartCount(true), 0)}
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
